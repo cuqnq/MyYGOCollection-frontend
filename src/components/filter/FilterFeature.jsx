@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import Button from './Button'; // your existing reusable button
-// import FilterModal from './FilterModal'; // you'll build this next
+import Button from './Button';
+// import FilterModal from './FilterModal'; 
 
 function FilterFeature({ filters, onToggleOption, onClearAll }) {
   // isOpen starts false, the modal is closed until the user clicks the button

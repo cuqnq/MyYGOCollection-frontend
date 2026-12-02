@@ -94,8 +94,8 @@ function RightSideBar({ card, onChangeQuantity }) {
 
         {/* Details every card has */}
         <h2>{card.card_name}</h2>
-        <p>Set: {card.set_code}</p>
-        <p>Rarity: {card.rarity}</p>
+        <p>Set: {card.set_code} | Rarity: {card.rarity}</p>
+       {/* <p>Rarity: {card.rarity}</p> */}
 
         {/* Card effect or flavor text, in a box colored like the real card's text box.
             Long text scrolls inside the box. tabIndex={0} lets keyboard users scroll it. */}
